@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcoCharger_Repaso", "EcoCharger_Repaso\EcoCharger_Repaso.csproj", "{C98AA9F9-7F56-4E7E-B43D-C94D736559BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C98AA9F9-7F56-4E7E-B43D-C94D736559BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C98AA9F9-7F56-4E7E-B43D-C94D736559BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C98AA9F9-7F56-4E7E-B43D-C94D736559BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C98AA9F9-7F56-4E7E-B43D-C94D736559BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8A826BB-367F-4963-BE90-2927EDDBA3CD}
+	EndGlobalSection
+EndGlobal
